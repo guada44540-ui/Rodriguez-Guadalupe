@@ -1,6 +1,7 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
+- **Apellido y nombre:** Guadalupe Rodriguez
 - **Carrera:** Tecnicatura Superior en Preceptoría
-- **Cohorte / turno:**
-- **Fecha:**
+- **Cohorte / turno:** INT
+- **Fecha:** 18/12/2026
+- 
