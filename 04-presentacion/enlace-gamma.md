@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Convivencia-en-el-grupo-del-curso-que-nos-dijo-la-encuesta-n1m55bs5v1snft4
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
@@ -8,3 +8,4 @@
 3. Hallazgo principal 1 (según tu consigna)
 4. Hallazgo principal 2, con gráfico (según tu consigna)
 5. Recomendación final
+
